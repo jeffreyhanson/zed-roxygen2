@@ -1,0 +1,11 @@
+[package]
+name = "roxygen2-zed"
+version = "0.0.1"
+edition = "2021"
+
+[lib]
+path = "src/roxygen2.rs"
+crate-type = ["cdylib"]
+
+[dependencies]
+zed_extension_api = "0.4.0"

@@ -1,0 +1,18 @@
+#' title
+#' extended description
+#' @param x `integer` input parameter.
+#' @param y `integer` input parameter.
+#' @details greg is a fish
+#' @return A `data.frame`
+#' @aliases f1 f2 f3
+#' @export
+
+
+title
+extended description
+@param x `integer` input parameter.
+@param y `integer` input parameter.
+@details greg is a fish
+@return A `data.frame`
+@aliases f1 f2 f3
+@export

@@ -1,0 +1,13 @@
+id = "roxygen2"
+name = "Roxygen2"
+version = "0.0.1"
+schema_version = 1
+authors = [
+    "Jeffrey Hanson <jeffreyhanson@uqconnect.edu.au"
+]
+description = "Roxygen2 language support."
+repository = "https://github.com/jeffreyhanson/zed-roxygen2"
+
+[grammars.roxygen2]
+repository = "https://github.com/jeffreyhanson/tree-sitter-roxygen2"
+rev = "0a5973fa9e6245c3baf88f0793bad53878552298"
